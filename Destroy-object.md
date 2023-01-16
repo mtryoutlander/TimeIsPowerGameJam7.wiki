@@ -1,0 +1,1 @@
+How do you destroy object in unity? 
